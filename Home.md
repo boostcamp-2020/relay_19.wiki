@@ -8,10 +8,11 @@
 
 ### 소개합니다.
 
-R114
-![R114 옛날사진](https://files.slack.com/files-pri/T017VULDE49-F017RN5SVGA/_______________________________2020-0727_________________11.28.29.png)
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/r114.png" width = 500>
+ 
+# UI 가이드 라인
 
-
+[결과화면은 클릭해서 보세요](https://xd.adobe.com/view/2811b1b0-5e9a-4d2a-a3ce-566f177d4736-7d42/) 
 
 
 ## 핵심 기능
@@ -62,7 +63,9 @@ R114
 3. 분리된 요소로 매물을 검색하고 그 결과를 사용자에게 출력한다
 ```
 
-### 4. ✅참고 자료✅
+### 4. 기능 결과 화면
+
+### 5. ✅참고 자료✅
 
 * Naver Cloud Platform Chatbot service: https://www.ncloud.com/product/aiService/chatbot
 * 국토교통부 실거래가 공개시스탬: http://rtdown.molit.go.kr/
@@ -96,8 +99,9 @@ R114
 3. 인식된 사물의 이름을 옵션 태그로 달아 준다
 4. 집주인이 옵션 태그 여부를 삭제하거나 할 수 있다.
 ```
+### 4. 기능 결과 화면
 
-### 4. ✅참고 자료✅
+### 5. ✅참고 자료✅
 
 * 네이버 클라우드 플랫폼 Obejct Detection: [https://www.ncloud.com/product/aiService/objectDetection](https://www.ncloud.com/product/aiService/objectDetection)
 
@@ -131,8 +135,10 @@ R114
 2. 교육된 모델이 예상 가격을 산출한다.
 3. 사용자는 예상 가격을 참고해 최종 등록할 가격을 입력한다.
 ```
+### 4. 기능 결과 화면
 
-### 4. ✅참고 자료✅
+
+### 5. ✅참고 자료✅
 
 * 실거래가 시스템: http://rtdown.molit.go.kr/
 
