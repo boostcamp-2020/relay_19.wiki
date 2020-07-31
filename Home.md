@@ -64,6 +64,9 @@
 ```
 
 ### 4. 기능 결과 화면
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/A.png" width="300">
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/A2.png" width="300">
+
 
 ### 5. ✅참고 자료✅
 
@@ -101,6 +104,13 @@
 ```
 ### 4. 기능 결과 화면
 
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/B.png" width="300">
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/B2.png" width="300">
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/B3.png" width="300">
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/B4.png" width="300">
+
+
+
 ### 5. ✅참고 자료✅
 
 * 네이버 클라우드 플랫폼 Obejct Detection: [https://www.ncloud.com/product/aiService/objectDetection](https://www.ncloud.com/product/aiService/objectDetection)
@@ -136,6 +146,7 @@
 3. 사용자는 예상 가격을 참고해 최종 등록할 가격을 입력한다.
 ```
 ### 4. 기능 결과 화면
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/C.png" width="300">
 
 
 ### 5. ✅참고 자료✅
