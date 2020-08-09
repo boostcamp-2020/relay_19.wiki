@@ -15,6 +15,12 @@
 
 ***
 
+## 동작 흐름
+<img width="983" alt="판매자" src="https://user-images.githubusercontent.com/31726630/89731409-c4772380-da81-11ea-91c0-06a9d277ccd2.png">
+<img width="983" alt="구매자" src="https://user-images.githubusercontent.com/31726630/89731410-c6d97d80-da81-11ea-95c5-46bd2fd75cde.png">
+<img width="983" alt="DB" src="https://user-images.githubusercontent.com/31726630/89731412-c93bd780-da81-11ea-860c-43af8da98653.png">
+
+
 ## 실행 화면
 <img src="https://user-images.githubusercontent.com/31726630/89727682-de087300-da61-11ea-826f-2ca996c926e3.png" width="200">
 <img src="https://user-images.githubusercontent.com/31726630/89727690-f1b3d980-da61-11ea-9e8f-18b696378219.png" width="200">
