@@ -38,8 +38,6 @@
 
 ---
 
-![image_(1)]()
-![image_(2)]()
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/23303023/90242002-26ab9c00-de67-11ea-8cdf-79bc5e4c93b8.png" width="30%" />
