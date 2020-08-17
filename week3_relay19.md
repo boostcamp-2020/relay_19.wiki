@@ -6,9 +6,24 @@
 
 > 판매자가 업로드한 사진을 통해 가구 또는 사물을 추출하여 구매자에게 옵션으로 제공할 품목을 편리하게 선택할 수 있도록 제공합니다.
 
+### Contents
+
+- [역할 설정](#역할-설정)
+- [동작 흐름](#동작-흐름)
+- [실행 화면](#실행-화면)
+- [실행 영상](#실행-영상)
+- [개발 과정](#개발-과정)
+    - [UI 팀의 개발 과정](#ui-팀의-개발-과정)
+    - [API 팀의 개발 과정](#api-팀의-개발-과정)
+    - [DB 팀의 개발 과정](#db-팀의-개발-과정)
+- [체크포인트](#체크포인트)
+- [한줄평](#한줄평)
+
+
+
 ---
 
-- 역할 설정
+###  역할 설정
 1. **UI 팀** : 매물 등록 페이지에서 이미지 업로드 UI, API request, 매물 DB로 등록
 2. **API 팀** : NCP Object Detection API 를 이용한 객체 판별
 3. **DB 팀** : 옵션 기능 추가에 따른 테이블 수정
@@ -23,11 +38,10 @@
 2. **API 팀** : 김근수 김승언 이지원 조정래
 3. **DB 팀** : 고세림 박태희 조경환 현기엽
 
----
+
 
 ## 동작 흐름
 
----
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/23303023/90241260-a6d10200-de65-11ea-8f69-549a5621fc31.png" width="70%" align="center" />
@@ -36,21 +50,24 @@
 
 ## 실행 화면
 
----
 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/23303023/90242002-26ab9c00-de67-11ea-8cdf-79bc5e4c93b8.png" width="30%" />
+<img src="https://user-images.githubusercontent.com/23303023/90242002-26ab9c00-de67-11ea-8cdf-79bc5e4c93b8.png" width="30%" />  
 
 <img src="https://user-images.githubusercontent.com/23303023/90242004-27dcc900-de67-11ea-9a3f-85046c909b00.png" width="30%" />
 </p>
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/23303023/90346864-6ccf4e00-e067-11ea-81b5-9558f106a363.png" width="25%" />
+<img src="https://user-images.githubusercontent.com/23303023/90346808-14984c00-e067-11ea-9d29-2bcdfdc8e673.png" width="25%" />
+<img src="https://user-images.githubusercontent.com/23303023/90346806-1235f200-e067-11ea-88ce-df3d357eb0d8.png" width="25%" />
+</p>
+
+
 
 ## 실행 영상
-
----
-
-# 매물 등록 —> 매물 검색 실행 영상
+> 매물 등록 —> 매물 검색 시나리오
 
 ### 실제 주소로 검색
 <img src="https://user-images.githubusercontent.com/23303023/90241871-dd5b4c80-de66-11ea-9fec-3dd8825f63ec.gif" width="30%" />
@@ -59,13 +76,22 @@
 
 <img src="https://user-images.githubusercontent.com/23303023/90241873-df251000-de66-11ea-9f13-137bfe483415.gif" width="30%" />
 
+### 사물 인식
+
+> 추후 개발이 진행되어 영상을 새로 찍지 못했지만, 위 데모에서 아래와 같이 이미지 위에 옵션 박싱처리가 추가 되었다고 생각해주세요 :)
+
+<img src="https://user-images.githubusercontent.com/23303023/90347053-cdab5600-e068-11ea-9008-33c6542b02d3.gif" width="20%" />
+<img src="https://user-images.githubusercontent.com/23303023/90347072-efa4d880-e068-11ea-84c9-71e4204234d8.gif" width="20%" />
+<img src="https://user-images.githubusercontent.com/23303023/90346987-48c03c80-e068-11ea-9405-6bdaf127ee2c.gif" width="20%" />
+
+
 
 ## UI 팀의 개발 과정
 
 1. 매물 등록 페이지에 사진 첨부하는 뷰 추가
 2. 사진을 가지고 `object detection API` 요청
 3. 결과 값(인식된 사물들)을 보여줘서 옵션으로 제공할 품목을 선택하도록 추가
-
+3-1. 옵션으로 제공할 품목의 위치에 박싱처리 (by 기엽님)
 
 <img src="https://user-images.githubusercontent.com/44656036/90239054-e7c71780-de61-11ea-9a16-74a6cabaa7ab.png" width="30%" />
 <img src="https://user-images.githubusercontent.com/44656036/90239054-e7c71780-de61-11ea-9a16-74a6cabaa7ab.png" width="30%" />
@@ -83,10 +109,12 @@
 
 ### 매물 이미지 등록, 인식된 물체에서 원하는 옵션 선택
 
+챗봇의 답장 메시지를 탭하면 상세 정보 보여줌
+
 <img src="https://user-images.githubusercontent.com/44656036/90239083-f0b7e900-de61-11ea-9667-9d0cd4c21dfb.png" width="30%" />
 <img src="https://user-images.githubusercontent.com/44656036/90239083-f0b7e900-de61-11ea-9667-9d0cd4c21dfb.png" width="30%" />
 
-챗봇의 답장 메시지를 탭하면 상세 정보 보여줌
+
 
 ## API 팀의 개발 과정
 
