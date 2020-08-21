@@ -119,13 +119,13 @@
 
 ### 3. 기능 결과 화면
 
-![https://user-images.githubusercontent.com/44656036/90865683-b86a5a80-e3cd-11ea-98e2-70cf84330e97.png](https://user-images.githubusercontent.com/44656036/90865683-b86a5a80-e3cd-11ea-98e2-70cf84330e97.png)
+<img src="https://user-images.githubusercontent.com/44656036/90865683-b86a5a80-e3cd-11ea-98e2-70cf84330e97.png" width="150" />  
 
-![https://user-images.githubusercontent.com/44656036/90865749-d5069280-e3cd-11ea-9c60-fb0d0802db33.png](https://user-images.githubusercontent.com/44656036/90865749-d5069280-e3cd-11ea-9c60-fb0d0802db33.png)
+<img src="https://user-images.githubusercontent.com/44656036/90865749-d5069280-e3cd-11ea-9c60-fb0d0802db33.png" width="150" />  
 
-![https://user-images.githubusercontent.com/44656036/90863925-c36fbb80-e3ca-11ea-9be3-3bb65a35b8cb.png](https://user-images.githubusercontent.com/44656036/90863925-c36fbb80-e3ca-11ea-9be3-3bb65a35b8cb.png)
+<img src="https://user-images.githubusercontent.com/44656036/90863925-c36fbb80-e3ca-11ea-9be3-3bb65a35b8cb.png" width="150" />  
 
-![https://user-images.githubusercontent.com/44656036/90864613-f36b8e80-e3cb-11ea-92ff-69601ddbd47e.png](https://user-images.githubusercontent.com/44656036/90864613-f36b8e80-e3cb-11ea-92ff-69601ddbd47e.png)
+<img src="https://user-images.githubusercontent.com/44656036/90864613-f36b8e80-e3cb-11ea-92ff-69601ddbd47e.png" width="150" />  
 
 
 (면적, 계약연도, 층수, 준공일, 지역번호)를 통해 아파트 가격 예측에 성공하였다.
