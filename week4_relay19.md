@@ -32,17 +32,10 @@
 
 ## 실행 화면
 
-<p align="center">
-<img src="https://user-images.githubusercontent.com/23303023/90242002-26ab9c00-de67-11ea-8cdf-79bc5e4c93b8.png" width="30%" />  
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/image/1.png" width = 500>
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/image/2.png" width = 500>
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/image/3.png" width = 500>
 
-<img src="https://user-images.githubusercontent.com/23303023/90242004-27dcc900-de67-11ea-9a3f-85046c909b00.png" width="30%" />
-</p>
-
-<p align="center">
-<img src="https://user-images.githubusercontent.com/23303023/90346864-6ccf4e00-e067-11ea-81b5-9558f106a363.png" width="25%" />
-<img src="https://user-images.githubusercontent.com/23303023/90346808-14984c00-e067-11ea-9d29-2bcdfdc8e673.png" width="25%" />
-<img src="https://user-images.githubusercontent.com/23303023/90346806-1235f200-e067-11ea-88ce-df3d357eb0d8.png" width="25%" />
-</p>
 
 
 
@@ -57,13 +50,15 @@
 2. 추출된 위도, 경도를 통해 MapKit에 해당 위치 핀 찍기
 3. CreateML를 사용해 매매 예측가를 받아와 출력 
 
-<img src="https://user-images.githubusercontent.com/44656036/90239054-e7c71780-de61-11ea-9a16-74a6cabaa7ab.png" width="30%" />
-<img src="https://user-images.githubusercontent.com/44656036/90239054-e7c71780-de61-11ea-9a16-74a6cabaa7ab.png" width="30%" />
 
-챗봇의 답장 메시지를 탭하면 상세 정보 보여줌
+주소로 경도, 위도 추출
 
-<img src="https://user-images.githubusercontent.com/44656036/90239083-f0b7e900-de61-11ea-9667-9d0cd4c21dfb.png" width="30%" />
-<img src="https://user-images.githubusercontent.com/44656036/90239083-f0b7e900-de61-11ea-9667-9d0cd4c21dfb.png" width="30%" />
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/image/4.png" width = 500>
+
+해당 위치 핀 찍기
+
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/image/5.png" width = 500>
+
 
 
 ## Data 팀의 개발 과정
