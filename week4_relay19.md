@@ -123,6 +123,11 @@
 
 ![https://user-images.githubusercontent.com/44656036/90865749-d5069280-e3cd-11ea-9c60-fb0d0802db33.png](https://user-images.githubusercontent.com/44656036/90865749-d5069280-e3cd-11ea-9c60-fb0d0802db33.png)
 
+![https://user-images.githubusercontent.com/44656036/90863925-c36fbb80-e3ca-11ea-9be3-3bb65a35b8cb.png](https://user-images.githubusercontent.com/44656036/90863925-c36fbb80-e3ca-11ea-9be3-3bb65a35b8cb.png)
+
+![https://user-images.githubusercontent.com/44656036/90864613-f36b8e80-e3cb-11ea-92ff-69601ddbd47e.png](https://user-images.githubusercontent.com/44656036/90864613-f36b8e80-e3cb-11ea-92ff-69601ddbd47e.png)
+
+
 (면적, 계약연도, 층수, 준공일, 지역번호)를 통해 아파트 가격 예측에 성공하였다.
 
 
