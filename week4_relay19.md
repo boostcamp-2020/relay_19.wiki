@@ -32,11 +32,13 @@
 
 ## 실행 화면
 
-<img src="https://github.com/boostcamp-2020/relay_19/blob/master/image/1.png" width = 200>
-<img src="https://github.com/boostcamp-2020/relay_19/blob/master/image/2.png" width = 200>
-<img src="https://github.com/boostcamp-2020/relay_19/blob/master/image/3.png" width = 200>
-<img src="https://github.com/boostcamp-2020/relay_19/blob/master/image/gif.gif" width = 400>
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/image/1.png" width = 300>
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/image/2.png" width = 300>
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/image/3.png" width = 300>
 
+
+
+<img src="https://github.com/boostcamp-2020/relay_19/blob/master/image/gif.gif" width = 400>
 
 
 
