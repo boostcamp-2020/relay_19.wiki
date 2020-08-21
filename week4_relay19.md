@@ -80,10 +80,9 @@
 
 ## UI 팀의 개발 과정
 
-1. 매물 등록 페이지에 사진 첨부하는 뷰 추가
-2. 사진을 가지고 `object detection API` 요청
-3. 결과 값(인식된 사물들)을 보여줘서 옵션으로 제공할 품목을 선택하도록 추가  
-3-1. 옵션으로 제공할 품목의 위치에 박싱처리 (by 기엽님)
+1. 채팅방에서 클릭 된 주소를 받아와서 Naver API를 사용해서 해당 지역 위도, 경도 추출
+2. 추출된 위도, 경도를 통해 MapKit에 해당 위치 핀 찍기
+3. CreateML를 사용해 매매 예측가를 받아와 출력 
 
 <img src="https://user-images.githubusercontent.com/44656036/90239054-e7c71780-de61-11ea-9a16-74a6cabaa7ab.png" width="30%" />
 <img src="https://user-images.githubusercontent.com/44656036/90239054-e7c71780-de61-11ea-9a16-74a6cabaa7ab.png" width="30%" />
@@ -115,31 +114,31 @@
 
 1. SpotLight - CreateML
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b2aa2300-7f21-4276-9210-f793e7aa1c75/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b2aa2300-7f21-4276-9210-f793e7aa1c75/Untitled.png)
+![https://user-images.githubusercontent.com/44656036/90865255-0f236480-e3cd-11ea-86ff-c0a54e640cb5.png](https://user-images.githubusercontent.com/44656036/90865255-0f236480-e3cd-11ea-86ff-c0a54e640cb5.png)
 
 2. Tabular Regressor 로 프로젝트 생성
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a6bd945b-8bf1-455e-b7da-4bf61d1d92d8/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a6bd945b-8bf1-455e-b7da-4bf61d1d92d8/Untitled.png)
+![https://user-images.githubusercontent.com/44656036/90865274-19ddf980-e3cd-11ea-8f23-890db07a3fb0.png](https://user-images.githubusercontent.com/44656036/90865274-19ddf980-e3cd-11ea-8f23-890db07a3fb0.png)
 
 3. Training Data에 학습시킬 csv 파일 설정
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/495d09e6-522d-4a34-8213-ceb104d198f9/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/495d09e6-522d-4a34-8213-ceb104d198f9/Untitled.png)
+![https://user-images.githubusercontent.com/44656036/90865301-26fae880-e3cd-11ea-94a1-456894285ab8.png](https://user-images.githubusercontent.com/44656036/90865301-26fae880-e3cd-11ea-94a1-456894285ab8.png)
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ea764c04-0125-4b40-aba3-871927576470/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ea764c04-0125-4b40-aba3-871927576470/Untitled.png)
+![https://user-images.githubusercontent.com/44656036/90865496-66293980-e3cd-11ea-8214-d4787338356b.png](https://user-images.githubusercontent.com/44656036/90865496-66293980-e3cd-11ea-8214-d4787338356b.png)
 
 4. target을 sellPrice로 설정
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3786dbc2-2018-4de7-b93d-2f96a47c5ee1/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3786dbc2-2018-4de7-b93d-2f96a47c5ee1/Untitled.png)
+![https://user-images.githubusercontent.com/44656036/90865531-76d9af80-e3cd-11ea-8cdb-6b811b7aa2b4.png](https://user-images.githubusercontent.com/44656036/90865531-76d9af80-e3cd-11ea-8cdb-6b811b7aa2b4.png)
 
 5. Regression할 Feature 설정
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f2a9be40-737b-4bbf-929f-8507688363ca/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f2a9be40-737b-4bbf-929f-8507688363ca/Untitled.png)
+![https://user-images.githubusercontent.com/44656036/90865568-80fbae00-e3cd-11ea-86c2-fbed69210763.png](https://user-images.githubusercontent.com/44656036/90865568-80fbae00-e3cd-11ea-86c2-fbed69210763.png)
 
 6. Train
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c455b96e-9ab6-4a21-ac48-f3583f1acaec/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c455b96e-9ab6-4a21-ac48-f3583f1acaec/Untitled.png)
+![https://user-images.githubusercontent.com/44656036/90865589-8822bc00-e3cd-11ea-92f7-dd493bbabd96.png](https://user-images.githubusercontent.com/44656036/90865589-8822bc00-e3cd-11ea-92f7-dd493bbabd96.png)
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d147d3b7-408a-4a3b-a21c-ca46f7af569c/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d147d3b7-408a-4a3b-a21c-ca46f7af569c/Untitled.png)
+![https://user-images.githubusercontent.com/44656036/90865605-8eb13380-e3cd-11ea-8c9a-b66eb2db35d1.png](https://user-images.githubusercontent.com/44656036/90865605-8eb13380-e3cd-11ea-8c9a-b66eb2db35d1.png)
 
 ### 2. 프로그램 작동 과정
 
@@ -152,11 +151,12 @@
 
 ### 3. 기능 결과 화면
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8ea88493-b68b-4b49-8e50-9138ea9ca429/img-1_2020-08-21__3.46.41.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8ea88493-b68b-4b49-8e50-9138ea9ca429/img-1_2020-08-21__3.46.41.png)
+![https://user-images.githubusercontent.com/44656036/90865683-b86a5a80-e3cd-11ea-98e2-70cf84330e97.png](https://user-images.githubusercontent.com/44656036/90865683-b86a5a80-e3cd-11ea-98e2-70cf84330e97.png)
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7ab71ac8-f8c2-4ae6-8dff-7bcabe6ccc42/img-1_2020-08-21__3.46.47.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7ab71ac8-f8c2-4ae6-8dff-7bcabe6ccc42/img-1_2020-08-21__3.46.47.png)
+![https://user-images.githubusercontent.com/44656036/90865749-d5069280-e3cd-11ea-9c60-fb0d0802db33.png](https://user-images.githubusercontent.com/44656036/90865749-d5069280-e3cd-11ea-9c60-fb0d0802db33.png)
 
 (면적, 계약연도, 층수, 준공일, 지역번호)를 통해 아파트 가격 예측에 성공하였다.
+
 
 ```swift
 let LocationCode: [String:Int] = [“강남구“:1,
