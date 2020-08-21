@@ -15,10 +15,6 @@
 - 개발 과정
     - [UI 팀의 개발 과정](#ui-팀의-개발-과정)
     - [DATA 팀의 개발 과정](#data-팀의-개발-과정)
-- [체크 포인트](#체크-포인트)
-- [한줄평](https://github.com/boostcamp-2020/relay_19/wiki/week3_relay19#-한줄평)
-
-
 
 ---
 
@@ -37,15 +33,12 @@
 
 ## 동작 흐름
 
-
 <p align="center">
 <img src="https://user-images.githubusercontent.com/23303023/90241260-a6d10200-de65-11ea-8f69-549a5621fc31.png" width="70%" align="center" />
 <img width="70%" alt="_2020-08-14__5 03 17" src="https://user-images.githubusercontent.com/23303023/90241007-32965e80-de65-11ea-9719-dd5d2ffb9efa.png"  />
 </p>
 
 ## 실행 화면
-
-
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/23303023/90242002-26ab9c00-de67-11ea-8cdf-79bc5e4c93b8.png" width="30%" />  
@@ -62,19 +55,7 @@
 
 
 ## 실행 영상
-> 매물 등록 —> 매물 검색 시나리오
-
-### 지도에 핀
-
-<img src="https://user-images.githubusercontent.com/23303023/90241873-df251000-de66-11ea-9f13-137bfe483415.gif" width="30%" />
-
-### 거래가 예측
-
-> 추후 개발이 진행되어 영상을 새로 찍지 못했지만, 위 데모에서 아래와 같이 이미지 위에 옵션 박싱처리가 추가 되었다고 생각해주세요 :)
-
-<img src="https://user-images.githubusercontent.com/23303023/90347053-cdab5600-e068-11ea-9008-33c6542b02d3.gif" width="20%" />
-<img src="https://user-images.githubusercontent.com/23303023/90347072-efa4d880-e068-11ea-84c9-71e4204234d8.gif" width="20%" />
-<img src="https://user-images.githubusercontent.com/23303023/90346987-48c03c80-e068-11ea-9405-6bdaf127ee2c.gif" width="20%" />
+> 거래가 예측 시나리오
 
 
 
@@ -86,19 +67,6 @@
 
 <img src="https://user-images.githubusercontent.com/44656036/90239054-e7c71780-de61-11ea-9a16-74a6cabaa7ab.png" width="30%" />
 <img src="https://user-images.githubusercontent.com/44656036/90239054-e7c71780-de61-11ea-9a16-74a6cabaa7ab.png" width="30%" />
-
-### 매물 등록
-
-<img src="https://user-images.githubusercontent.com/44656036/90239078-eeee2580-de61-11ea-8e07-7d7b2981f4ce.png" width="30%" />
-<img src="https://user-images.githubusercontent.com/44656036/90239078-eeee2580-de61-11ea-8e07-7d7b2981f4ce.png" width="30%" />
-
-### 챗봇을 이용한 매물 검색
-
-<img src="https://user-images.githubusercontent.com/44656036/90239063-ea297180-de61-11ea-98a9-c2bb9a0287b7.png" width="30%" />
-<img src="https://user-images.githubusercontent.com/44656036/90239063-ea297180-de61-11ea-98a9-c2bb9a0287b7.png" width="30%" />
-
-
-### 매물 이미지 등록, 인식된 물체에서 원하는 옵션 선택
 
 챗봇의 답장 메시지를 탭하면 상세 정보 보여줌
 
