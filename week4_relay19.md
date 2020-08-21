@@ -9,7 +9,6 @@
 ### Contents
 
 - [역할 설정](#역할-설정)
-- [동작 흐름](#동작-흐름)
 - [실행 화면](#실행-화면)
 - [실행 영상](#실행-영상)
 - 개발 과정
@@ -30,13 +29,6 @@
 1. **UI 팀** : 강병영 박재현 조인택 허경영 홍경표
 2. **Data 팀** : 권지웅 김석호 김신우 장지석 정택현 최동규
 
-
-## 동작 흐름
-
-<p align="center">
-<img src="https://user-images.githubusercontent.com/23303023/90241260-a6d10200-de65-11ea-8f69-549a5621fc31.png" width="70%" align="center" />
-<img width="70%" alt="_2020-08-14__5 03 17" src="https://user-images.githubusercontent.com/23303023/90241007-32965e80-de65-11ea-9719-dd5d2ffb9efa.png"  />
-</p>
 
 ## 실행 화면
 
