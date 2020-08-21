@@ -9,13 +9,12 @@
 ### Contents
 
 - [역할 설정](#역할-설정)
-- [동작 흐름](#동작-흐름
+- [동작 흐름](#동작-흐름)
 - [실행 화면](#실행-화면)
 - [실행 영상](#실행-영상)
 - 개발 과정
     - [UI 팀의 개발 과정](#ui-팀의-개발-과정)
     - [API 팀의 개발 과정](#api-팀의-개발-과정)
-    - [DB 팀의 개발 과정](#db-팀의-개발-과정)
 - [체크 포인트](#체크-포인트)
 - [한줄평](https://github.com/boostcamp-2020/relay_19/wiki/week3_relay19#-한줄평)
 
@@ -24,20 +23,16 @@
 ---
 
 ###  역할 설정
-1. **UI 팀** : 매물 등록 페이지에서 이미지 업로드 UI, API request, 매물 DB로 등록
-2. **API 팀** : NCP Object Detection API 를 이용한 객체 판별
-3. **DB 팀** : 옵션 기능 추가에 따른 테이블 수정
+1. **UI 팀** : MapKit과 예측한 거래가 출력
+2. **Data 팀** : CoreML에서 regression를 사용하여 예측값 추출
+
 
 - 팀원 분배
 
-저희는 철저하게 선착순으로 팀을 나누었습니다. 자신있는 분야를 선택하는 캠퍼들도, 처음 접해보거나 도전해보고 싶었던 분야로 선택한 캠퍼들도 있었습니다. 🥁 
+저희는 UI와 Data에 인원수를 정하지 않고 하고싶은 분야를 했습니다.
 
-*(DB 쪽 다뤄보고 싶었는데 오늘 많이 배웠습니다 😆 안 해본 분야라 진입장벽이 높았는데 이제 저도 할 수 있을 것 같아요 ~~~~~! -이 파트 작성자)*
-
-1. **UI 팀** : 조기현 최철웅 홍경표 홍동현
-2. **API 팀** : 김근수 김승언 이지원 조정래
-3. **DB 팀** : 고세림 박태희 조경환 현기엽
-
+1. **UI 팀** : 강병영 박재현 조인택 허경영 홍경표
+2. **Data 팀** : 권지웅 김석호 김신우 장지석 정택현 최동규
 
 
 ## 동작 흐름
@@ -69,14 +64,11 @@
 ## 실행 영상
 > 매물 등록 —> 매물 검색 시나리오
 
-### 실제 주소로 검색
-<img src="https://user-images.githubusercontent.com/23303023/90241871-dd5b4c80-de66-11ea-9fec-3dd8825f63ec.gif" width="30%" />
-
-### 강남구로 검색
+### 지도에 핀
 
 <img src="https://user-images.githubusercontent.com/23303023/90241873-df251000-de66-11ea-9f13-137bfe483415.gif" width="30%" />
 
-### 사물 인식
+### 거래가 예측
 
 > 추후 개발이 진행되어 영상을 새로 찍지 못했지만, 위 데모에서 아래와 같이 이미지 위에 옵션 박싱처리가 추가 되었다고 생각해주세요 :)
 
@@ -115,104 +107,82 @@
 <img src="https://user-images.githubusercontent.com/44656036/90239083-f0b7e900-de61-11ea-9667-9d0cd4c21dfb.png" width="30%" />
 
 
+## Data 팀의 개발 과정
 
-## API 팀의 개발 과정
+**[Using Create ML](https://medium.com/skafosai/using-create-ml-with-tabular-data-classification-and-regression-for-core-ml-and-ios-74e44f2121de) 참고**
 
-**[Naver Cloud Platform Object Detection API](https://apidocs.ncloud.com/ko/ai-naver/object_detection/object/) 사용**
+### 1. 모델 제작
 
-1. `nCloud Object Detection` 어플리케이션 등록
-2. 객체 탐지 API 요청
-    - 등록 과정에서 발급 받은 Client ID 및 Key 사용
-    - `Alamofire`를 통한 HTTP Upload 요청 및 결과 저장 (JSON)
+1. SpotLight - CreateML
 
-    <img width="206" alt="_2020-08-14__5 09 12" src="https://user-images.githubusercontent.com/23303023/90241010-33c78b80-de65-11ea-94dd-b88ab8b64576.png">
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b2aa2300-7f21-4276-9210-f793e7aa1c75/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b2aa2300-7f21-4276-9210-f793e7aa1c75/Untitled.png)
 
-3. 결과데이터 가공
-    - 중복 데이터 제거
-    - `MappingTable` 을 통한 영문 → 한글 결과 변환
-    - `detection_score` 를 이용해 thresholding 처리
+2. Tabular Regressor 로 프로젝트 생성
 
-## DB 팀의 개발 과정
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a6bd945b-8bf1-455e-b7da-4bf61d1d92d8/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a6bd945b-8bf1-455e-b7da-4bf61d1d92d8/Untitled.png)
 
-1. 테이블 수정 : column 추가
-    - 기존 sqlite 저장파일 boost.db → boost1.db로 변경
-    - 이미지 파일의 이름을 TEXT로 저장하는 `ImageName`
-    - 옵션 목록을 INTEGER로 저장하는 `FurnitureOptions`
-2. 선택한 이미지를 로컬에 저장
-    - 파일 경로가 매번 바뀌기 때문에, **이미지 파일 이름을 DB에 저장**
-3. 옵션 목록 `bitset`으로 변환 → `Optionset`이용
+3. Training Data에 학습시킬 csv 파일 설정
 
-```swift
-struct FurnitureOptions: OptionSet {
-    let rawValue: Int
-    
-    static let 의자    = FurnitureOptions(rawValue: 1 << 0)
-    static let 쇼파  = FurnitureOptions(rawValue: 1 << 1)
-    static let 침대   = FurnitureOptions(rawValue: 1 << 2)
-    static let 식사테이블   = FurnitureOptions(rawValue: 1 << 3)
-    static let TV모니터   = FurnitureOptions(rawValue: 1 << 4)
-    static let 전자레인지   = FurnitureOptions(rawValue: 1 << 5)
-    static let 오븐   = FurnitureOptions(rawValue: 1 << 6)
-    static let 냉장고   = FurnitureOptions(rawValue: 1 << 7)
-    static let `default` = FurnitureOptions(rawValue: 1 << 8)
-    
-    static let all: FurnitureOptions = [.의자, .쇼파, .침대, .식사테이블, .TV모니터, .TV모니터, .전자레인지, .오븐, .냉장고]
-    
-    static func makeOptions(set: Set<String>) -> FurnitureOptions {
-        FurnitureOptions(set.map { string -> FurnitureOptions in
-            switch string {
-            case "의자":
-                return .의자
-            case "쇼파":
-                return .쇼파
-            case "침대":
-                return .침대
-            case "식사테이블":
-                return .식사테이블
-            case "TV모니터":
-                return .TV모니터
-            case "전자레인지":
-                return .전자레인지
-            case "오븐":
-                return .오븐
-            case "냉장고":
-                return .냉장고
-            default:
-                return .default
-            }
-        })
-    }
-}
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/495d09e6-522d-4a34-8213-ceb104d198f9/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/495d09e6-522d-4a34-8213-ceb104d198f9/Untitled.png)
+
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ea764c04-0125-4b40-aba3-871927576470/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ea764c04-0125-4b40-aba3-871927576470/Untitled.png)
+
+4. target을 sellPrice로 설정
+
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3786dbc2-2018-4de7-b93d-2f96a47c5ee1/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3786dbc2-2018-4de7-b93d-2f96a47c5ee1/Untitled.png)
+
+5. Regression할 Feature 설정
+
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f2a9be40-737b-4bbf-929f-8507688363ca/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f2a9be40-737b-4bbf-929f-8507688363ca/Untitled.png)
+
+6. Train
+
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c455b96e-9ab6-4a21-ac48-f3583f1acaec/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c455b96e-9ab6-4a21-ac48-f3583f1acaec/Untitled.png)
+
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d147d3b7-408a-4a3b-a21c-ca46f7af569c/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d147d3b7-408a-4a3b-a21c-ca46f7af569c/Untitled.png)
+
+### 2. 프로그램 작동 과정
+
+```
+1. 사용자(판매자) 로부터 위의 요구사항을 입력 받는다.(면적, 계약연도, 층수, 준공일, 지역번호)
+2. 교육된 모델이 예상 가격을 산출한다.
+3. 사용자는 예상 가격을 참고해 최종 등록할 가격을 입력한다.
+
 ```
 
-# 체크 포인트
+### 3. 기능 결과 화면
 
-✅ 매물 사진에 있는 가구들을 Detection 할 수 있는가?
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8ea88493-b68b-4b49-8e50-9138ea9ca429/img-1_2020-08-21__3.46.41.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8ea88493-b68b-4b49-8e50-9138ea9ca429/img-1_2020-08-21__3.46.41.png)
 
-✅ Detection 된 가구들을 출력하고 user로 하여금 선택 가능한가?
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7ab71ac8-f8c2-4ae6-8dff-7bcabe6ccc42/img-1_2020-08-21__3.46.47.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7ab71ac8-f8c2-4ae6-8dff-7bcabe6ccc42/img-1_2020-08-21__3.46.47.png)
 
-✅ 매물 Database에 가구 옵션들을 저장하고 불러올 수 있는가?
+(면적, 계약연도, 층수, 준공일, 지역번호)를 통해 아파트 가격 예측에 성공하였다.
 
-## 🎤 한줄평
+```swift
+let LocationCode: [String:Int] = [“강남구“:1,
+                 “강동구“:2,
+                 “강북구“:3,
+                 “강서구“:4,
+                 “관악구“:5,
+                 “광진구“:6,
+                 “구로구“:7,
+                 “금천구“:8,
+                 “노원구“:9,
+                 “도봉구“:10,
+                 “동대문구“:11,
+                 “동작구“:12,
+                 “마포구“:13,
+                 “서대문구“:14,
+                 “서초구“:15,
+                 “성동구“:16,
+                 “성북구“:17,
+                 “송파구“:18,
+                 “양천구“:19,
+                 “영등포구“:20,
+                 “용산구“:21,
+                 “은평구“:22,
+                 “종로구“:23,
+                 “중구“:24,
+                 “중랑구“:25]
 
-조정래 - API팀 훈수코딩 재밌었습니다. UI팀 DB팀도 다들 너무 고생 많이 하셨어요 😝 👻
-
-현기엽 - DB팀 함께해서 즐거웠습니다. 시간나면 박싱 꼭 해볼거에요.. UI팀, API팀도 고생 많으셨어요 🙂🌭
-
-조기현 - 세 팀 모두 고생하셨구, 철웅님 가장 고생 많이 하신거 같아요!! 라이브 코딩 재밌게 봤습니다.
-
-홍경표 - 국내 최고의 iOS 슈퍼루키 님들과 함께해서 재밌었습니다,,, 다들 꽃길만 걸으시길,,🌼
-
-고세림 - 오늘도 역시나 넘 재밌었습니다 .. 앱에서 DB 다루는 거 배워갑니다 👍🏻 결과물 합치는 과정 너무 재밌었어요 ㅋㅋㅋㅋ 시연 리허설 꿀잼 . .. 오케이컷 ~~~~ 🎬
-
-이지원 - 다들 수고 많으셨습니다! 'ㅅ')/ 마지막에 헤어밴드 쓰고 있어서 사진은 못 찍었네요 ㅎㅎ;; 뎨동뎨동
-
-김근수 - 전날 술먹고 뇌정지 왔었는데 심폐소생술 해주셔서 감사해요🤩 (API 작성 할때 테스트 코드 남겨놔서 20분 날려 먹은 똥 죄송합니다.....💩)
-
-최철웅 - 오늘도 역시 재밌었습니다. 이정도 팀워크면 멤버십도 문제 없겠어요 ^__^ 다들 멤버십에서 뵈어요 👋
-
-홍동현 - 이렇게 많은 인원이 협업하는 건 처음이었는데 너무 즐거운 시간이었어요!!😁
-
-박태희 - 덕분에 많은걸 배울 수 있었고, 팀원분들 덕분에 너무 재밌고 유익한 시간이었습니다!
-
-김승언 - 저번주는 DB를 할 수 있었고, 이번주는 API에 대한 기능을 할 수 있었습니다😁 다들 고생하셨습니다😸
+```
