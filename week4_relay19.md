@@ -38,6 +38,7 @@
 
 
 해당 위치에 핀이 찍힌 영상
+
 <img src="https://github.com/boostcamp-2020/relay_19/blob/master/image/gif.gif" width = 400>
 
 
